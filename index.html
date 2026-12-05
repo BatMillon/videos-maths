@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidéos de maths</title>
+<style>
+:root{--bg:#fbfaf6;--ink:#1f2340;--mute:#666b85;--acc:#f2c400;--acc2:#2f3a8f;--card:#fff;--line:#e6e2d6}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);padding:22px 16px 18px}
+.wrap{max-width:1100px;margin:0 auto}
+h1{margin:0 0 4px;font-size:1.7rem;color:var(--acc2)}
+.sub{margin:0 0 14px;color:#4a4a30;font-size:.95rem}
+#q{width:100%;font-size:1.1rem;padding:12px 14px;border:2px solid var(--acc2);border-radius:10px;outline:none}
+#q:focus{box-shadow:0 0 0 3px rgba(47,58,143,.25)}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 4px}
+nav button{border:1.5px solid var(--acc2);background:#fff;color:var(--acc2);border-radius:999px;padding:6px 12px;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--acc2);color:#fff}
+main{padding:8px 16px 40px}
+h2{font-size:1.15rem;margin:22px 0 10px;color:var(--acc2);border-bottom:2px solid var(--line);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;gap:10px;align-items:flex-start}
+.card:hover,.card:focus{border-color:var(--acc2);outline:none;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.play{flex:none;width:34px;height:34px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.play:after{content:"";border-left:12px solid var(--acc2);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.t{font-weight:600;line-height:1.3}
+.th{font-size:.8rem;color:var(--mute);margin-top:4px}
+.vide{color:var(--mute);padding:30px 0}
+#lect{position:fixed;inset:0;background:rgba(10,12,30,.88);display:none;align-items:center;justify-content:center;padding:12px;z-index:9}
+#lect.on{display:flex}
+.box{width:min(100%,460px);max-height:100%;display:flex;flex-direction:column;gap:8px}
+.box video{width:100%;max-height:calc(100vh - 110px);background:#000;border-radius:8px}
+.bar{display:flex;justify-content:space-between;align-items:center;color:#fff;gap:10px}
+.bar b{font-weight:600}
+.bar button,.bar a{background:#fff;color:var(--ink);border:0;border-radius:8px;padding:6px 10px;font-size:.9rem;cursor:pointer;text-decoration:none;white-space:nowrap}
+footer{color:var(--mute);font-size:.8rem;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Vidéos de maths</h1>
+<p class="sub">Constructions, aires, volumes, symétries… Tape un mot (ex. « médiatrice », « aire triangle ») ou choisis un thème.</p>
+<input id="q" type="search" placeholder="Rechercher une vidéo…" autocomplete="off" aria-label="Rechercher une vidéo">
+</div></header>
+<div class="wrap">
+<nav id="nav" aria-label="Thèmes"></nav>
+<main id="main"></main>
+</div>
+<footer id="foot"></footer>
+<div id="lect" role="dialog" aria-modal="true"><div class="box">
+<div class="bar"><b id="lt"></b><span><a id="dl" download>Télécharger</a> <button id="close" aria-label="Fermer">✕</button></span></div>
+<video id="vid" controls playsinline preload="metadata"></video>
+</div></div>
+<script src="catalogue.js"></script>
+<script>
+(function(){
+var V=(window.CATALOGUE&&CATALOGUE.videos)||[], TH=(window.CATALOGUE&&CATALOGUE.themes)||[];
+var norm=function(s){return (s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/['’\-]/g," ").replace(/\s+/g," ").trim();};
+V.forEach(function(v){v._t=norm(v.t);v._k=(v.k||[]).map(function(x){return [norm(x[0]),x[1]];});});
+var cur="Tout", q=document.getElementById("q"), main=document.getElementById("main"), nav=document.getElementById("nav");
+function score(v,words){
+  var s=0;
+  for(var i=0;i<words.length;i++){
+    var w=words[i], best=0;
+    if(v._t.indexOf(w)>=0) best=4;
+    v._k.forEach(function(k){ if(k[0].indexOf(w)>=0||(w.length>3&&w.indexOf(k[0])>=0)) best=Math.max(best,k[1]); });
+    if(!best) return 0; s+=best;
+  }
+  return s;
+}
+function card(v){
+  var b=document.createElement("button"); b.className="card";
+  b.innerHTML='<span class="play"></span><span><span class="t"></span><div class="th"></div></span>';
+  b.querySelector(".t").textContent=v.t; b.querySelector(".th").textContent=v.theme;
+  b.onclick=function(){ouvrir(v);}; return b;
+}
+function rendre(){
+  var words=norm(q.value).split(" ").filter(function(w){return w.length>1;});
+  main.innerHTML="";
+  if(words.length){
+    var r=V.map(function(v){return [score(v,words),v];}).filter(function(x){return x[0]>0;}).sort(function(a,b){return b[0]-a[0]||a[1].t.localeCompare(b[1].t);});
+    var h=document.createElement("h2"); h.textContent=r.length+" résultat"+(r.length>1?"s":""); main.appendChild(h);
+    if(!r.length){var p=document.createElement("p");p.className="vide";p.textContent="Aucune vidéo trouvée. Essaie un autre mot.";main.appendChild(p);return;}
+    var g=document.createElement("div"); g.className="grid"; r.forEach(function(x){g.appendChild(card(x[1]));}); main.appendChild(g); return;
+  }
+  TH.forEach(function(t){
+    if(cur!=="Tout"&&cur!==t) return;
+    var l=V.filter(function(v){return v.theme===t;}); if(!l.length) return;
+    var h=document.createElement("h2"); h.textContent=t; main.appendChild(h);
+    var g=document.createElement("div"); g.className="grid"; l.forEach(function(v){g.appendChild(card(v));}); main.appendChild(g);
+  });
+}
+function menu(){
+  nav.innerHTML="";
+  ["Tout"].concat(TH.filter(function(t){return V.some(function(v){return v.theme===t;});})).forEach(function(t){
+    var b=document.createElement("button"); b.textContent=t; if(t===cur) b.className="on";
+    b.onclick=function(){cur=t; q.value=""; menu(); rendre();}; nav.appendChild(b);
+  });
+}
+var lect=document.getElementById("lect"), vid=document.getElementById("vid");
+function ouvrir(v){
+  document.getElementById("lt").textContent=v.t; vid.src=v.url; document.getElementById("dl").href=v.url;
+  lect.className="on"; history.replaceState(null,"","#"+v.id); vid.play().catch(function(){});
+}
+function fermer(){vid.pause(); vid.removeAttribute("src"); vid.load(); lect.className=""; history.replaceState(null,"",location.pathname+location.search);}
+document.getElementById("close").onclick=fermer;
+lect.onclick=function(e){if(e.target===lect) fermer();};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&lect.className) fermer();});
+q.oninput=rendre;
+menu(); rendre();
+var h=location.hash.slice(1); if(h){var v=V.filter(function(x){return x.id===h;})[0]; if(v) ouvrir(v);}
+document.getElementById("foot").textContent=V.length+" vidéos"+(window.CATALOGUE&&CATALOGUE.maj?" · mis à jour le "+CATALOGUE.maj:"");
+})();
+</script>
+</body>
+</html>
