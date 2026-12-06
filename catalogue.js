@@ -29,7 +29,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/aire-d-un-parallelogramme.mp4"
+                       "url":  "v/aire-d-un-parallelogramme.mp4"
                    },
                    {
                        "id":  "aire-d-un-triangle-application-triangle-obtus",
@@ -49,7 +49,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/aire-d-un-triangle-application-triangle-obtus.mp4"
+                       "url":  "v/aire-d-un-triangle-application-triangle-obtus.mp4"
                    },
                    {
                        "id":  "aire-d-un-triangle-autre-decoupage",
@@ -69,7 +69,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/aire-d-un-triangle-autre-decoupage.mp4"
+                       "url":  "v/aire-d-un-triangle-autre-decoupage.mp4"
                    },
                    {
                        "id":  "aire-d-un-triangle",
@@ -89,7 +89,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/aire-d-un-triangle.mp4"
+                       "url":  "v/aire-d-un-triangle.mp4"
                    },
                    {
                        "id":  "appartenance",
@@ -117,7 +117,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/appartenance.mp4"
+                       "url":  "v/appartenance.mp4"
                    },
                    {
                        "id":  "construction-de-la-bissectrice-d-un-angle",
@@ -141,7 +141,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-de-la-bissectrice-d-un-angle.mp4"
+                       "url":  "v/construction-de-la-bissectrice-d-un-angle.mp4"
                    },
                    {
                        "id":  "construction-de-la-mediatrice-compas-et-regle-non-graduee",
@@ -161,7 +161,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-de-la-mediatrice-compas-et-regle-non-graduee.mp4"
+                       "url":  "v/construction-de-la-mediatrice-compas-et-regle-non-graduee.mp4"
                    },
                    {
                        "id":  "construction-de-la-mediatrice-regle-et-equerre",
@@ -181,7 +181,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-de-la-mediatrice-regle-et-equerre.mp4"
+                       "url":  "v/construction-de-la-mediatrice-regle-et-equerre.mp4"
                    },
                    {
                        "id":  "construction-du-cercle-circonscrit-triangle-aigu",
@@ -209,7 +209,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-cercle-circonscrit-triangle-aigu.mp4"
+                       "url":  "v/construction-du-cercle-circonscrit-triangle-aigu.mp4"
                    },
                    {
                        "id":  "construction-du-cercle-circonscrit-triangle-obtus",
@@ -237,7 +237,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-cercle-circonscrit-triangle-obtus.mp4"
+                       "url":  "v/construction-du-cercle-circonscrit-triangle-obtus.mp4"
                    },
                    {
                        "id":  "construction-du-cercle-inscrit",
@@ -265,7 +265,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-cercle-inscrit.mp4"
+                       "url":  "v/construction-du-cercle-inscrit.mp4"
                    },
                    {
                        "id":  "construction-du-symetrique-axial-d-un-point-compas",
@@ -293,7 +293,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-symetrique-axial-d-un-point-compas.mp4"
+                       "url":  "v/construction-du-symetrique-axial-d-un-point-compas.mp4"
                    },
                    {
                        "id":  "construction-du-symetrique-axial-d-un-point-regle-et-equerre",
@@ -321,7 +321,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-symetrique-axial-d-un-point-regle-et-equerre.mp4"
+                       "url":  "v/construction-du-symetrique-axial-d-un-point-regle-et-equerre.mp4"
                    },
                    {
                        "id":  "construction-du-symetrique-axial-d-un-triangle-compas",
@@ -349,7 +349,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-symetrique-axial-d-un-triangle-compas.mp4"
+                       "url":  "v/construction-du-symetrique-axial-d-un-triangle-compas.mp4"
                    },
                    {
                        "id":  "construction-du-symetrique-axial-d-un-triangle-regle-et-equerre",
@@ -377,7 +377,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-symetrique-axial-d-un-triangle-regle-et-equerre.mp4"
+                       "url":  "v/construction-du-symetrique-axial-d-un-triangle-regle-et-equerre.mp4"
                    },
                    {
                        "id":  "construire-un-patron-de-cone",
@@ -386,7 +386,7 @@ window.CATALOGUE = {
                        "k":  [
 
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-cone.mp4"
+                       "url":  "v/construire-un-patron-de-cone.mp4"
                    },
                    {
                        "id":  "construire-un-patron-de-cylindre",
@@ -414,7 +414,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-cylindre.mp4"
+                       "url":  "v/construire-un-patron-de-cylindre.mp4"
                    },
                    {
                        "id":  "construire-un-patron-de-pave-droit",
@@ -438,7 +438,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-pave-droit.mp4"
+                       "url":  "v/construire-un-patron-de-pave-droit.mp4"
                    },
                    {
                        "id":  "construire-un-patron-de-pyramide-a-base-rectangulaire",
@@ -462,7 +462,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-pyramide-a-base-rectangulaire.mp4"
+                       "url":  "v/construire-un-patron-de-pyramide-a-base-rectangulaire.mp4"
                    },
                    {
                        "id":  "conversion-des-aires",
@@ -494,7 +494,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/conversion-des-aires.mp4"
+                       "url":  "v/conversion-des-aires.mp4"
                    },
                    {
                        "id":  "conversion-des-volumes",
@@ -534,7 +534,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/conversion-des-volumes.mp4"
+                       "url":  "v/conversion-des-volumes.mp4"
                    },
                    {
                        "id":  "formule-de-l-aire-d-un-triangle",
@@ -554,7 +554,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/formule-de-l-aire-d-un-triangle.mp4"
+                       "url":  "v/formule-de-l-aire-d-un-triangle.mp4"
                    },
                    {
                        "id":  "illustrer-la-symetrie-axiale",
@@ -582,7 +582,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/illustrer-la-symetrie-axiale.mp4"
+                       "url":  "v/illustrer-la-symetrie-axiale.mp4"
                    },
                    {
                        "id":  "illustrer-la-symetrie-centrale",
@@ -606,7 +606,7 @@ window.CATALOGUE = {
                                      3
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/illustrer-la-symetrie-centrale.mp4"
+                       "url":  "v/illustrer-la-symetrie-centrale.mp4"
                    },
                    {
                        "id":  "le-vocabulaire-des-solides",
@@ -658,7 +658,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/le-vocabulaire-des-solides.mp4"
+                       "url":  "v/le-vocabulaire-des-solides.mp4"
                    },
                    {
                        "id":  "le-vocabulaire-du-cercle",
@@ -694,7 +694,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/le-vocabulaire-du-cercle.mp4"
+                       "url":  "v/le-vocabulaire-du-cercle.mp4"
                    },
                    {
                        "id":  "les-demi-droites",
@@ -718,7 +718,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/les-demi-droites.mp4"
+                       "url":  "v/les-demi-droites.mp4"
                    },
                    {
                        "id":  "les-droites",
@@ -746,7 +746,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/les-droites.mp4"
+                       "url":  "v/les-droites.mp4"
                    },
                    {
                        "id":  "les-segments",
@@ -774,7 +774,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/les-segments.mp4"
+                       "url":  "v/les-segments.mp4"
                    },
                    {
                        "id":  "les-trois-hauteurs-et-l-orthocentre",
@@ -806,7 +806,7 @@ window.CATALOGUE = {
                                      3
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/les-trois-hauteurs-et-l-orthocentre.mp4"
+                       "url":  "v/les-trois-hauteurs-et-l-orthocentre.mp4"
                    },
                    {
                        "id":  "les-trois-medianes-et-le-centre-de-gravite",
@@ -846,7 +846,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/les-trois-medianes-et-le-centre-de-gravite.mp4"
+                       "url":  "v/les-trois-medianes-et-le-centre-de-gravite.mp4"
                    },
                    {
                        "id":  "mesurer-un-angle-rapporteur",
@@ -862,7 +862,7 @@ window.CATALOGUE = {
                                      3
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/mesurer-un-angle-rapporteur.mp4"
+                       "url":  "v/mesurer-un-angle-rapporteur.mp4"
                    },
                    {
                        "id":  "symetrie-centrale-symetrique-d-un-point",
@@ -890,7 +890,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/symetrie-centrale-symetrique-d-un-point.mp4"
+                       "url":  "v/symetrie-centrale-symetrique-d-un-point.mp4"
                    },
                    {
                        "id":  "symetrie-centrale-symetrique-d-un-triangle",
@@ -918,7 +918,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/symetrie-centrale-symetrique-d-un-triangle.mp4"
+                       "url":  "v/symetrie-centrale-symetrique-d-un-triangle.mp4"
                    },
                    {
                        "id":  "tracer-une-hauteur-d-un-triangle",
@@ -950,7 +950,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/tracer-une-hauteur-d-un-triangle.mp4"
+                       "url":  "v/tracer-une-hauteur-d-un-triangle.mp4"
                    },
                    {
                        "id":  "tracer-une-mediane-d-un-triangle",
@@ -978,7 +978,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/tracer-une-mediane-d-un-triangle.mp4"
+                       "url":  "v/tracer-une-mediane-d-un-triangle.mp4"
                    },
                    {
                        "id":  "volume-du-pave-droit",
@@ -1014,7 +1014,7 @@ window.CATALOGUE = {
                                      1
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/volume-du-pave-droit.mp4"
+                       "url":  "v/volume-du-pave-droit.mp4"
                    },
                    {
                        "id":  "volume-d-un-prisme",
@@ -1042,7 +1042,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/volume-d-un-prisme.mp4"
+                       "url":  "v/volume-d-un-prisme.mp4"
                    },
                    {
                        "id":  "volume-d-une-pyramide",
@@ -1070,7 +1070,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/volume-d-une-pyramide.mp4"
+                       "url":  "v/volume-d-une-pyramide.mp4"
                    },
                    {
                        "id":  "volume-d-une-sphere",
@@ -1098,7 +1098,7 @@ window.CATALOGUE = {
                                      2
                                  ]
                              ],
-                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/volume-d-une-sphere.mp4"
+                       "url":  "v/volume-d-une-sphere.mp4"
                    }
                ]
 };
