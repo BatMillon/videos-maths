@@ -1,5 +1,5 @@
 window.CATALOGUE = {
-    "maj":  "05/12/2026",
+    "maj":  "06/12/2026",
     "themes":  [
                    "Droites et segments",
                    "Angles et cercle",
@@ -378,6 +378,91 @@ window.CATALOGUE = {
                                  ]
                              ],
                        "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construction-du-symetrique-axial-d-un-triangle-regle-et-equerre.mp4"
+                   },
+                   {
+                       "id":  "construire-un-patron-de-cone",
+                       "t":  "Construire un patron de cône",
+                       "theme":  "Autres",
+                       "k":  [
+
+                             ],
+                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-cone.mp4"
+                   },
+                   {
+                       "id":  "construire-un-patron-de-cylindre",
+                       "t":  "Construire un patron de cylindre",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "patron",
+                                     3
+                                 ],
+                                 [
+                                     "cylindre",
+                                     3
+                                 ],
+                                 [
+                                     "perimetre",
+                                     2
+                                 ],
+                                 [
+                                     "rayon",
+                                     1
+                                 ],
+                                 [
+                                     "solide",
+                                     1
+                                 ]
+                             ],
+                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-cylindre.mp4"
+                   },
+                   {
+                       "id":  "construire-un-patron-de-pave-droit",
+                       "t":  "Construire un patron de pavé droit",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "patron",
+                                     3
+                                 ],
+                                 [
+                                     "pave",
+                                     3
+                                 ],
+                                 [
+                                     "pave droit",
+                                     3
+                                 ],
+                                 [
+                                     "solide",
+                                     1
+                                 ]
+                             ],
+                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-pave-droit.mp4"
+                   },
+                   {
+                       "id":  "construire-un-patron-de-pyramide-a-base-rectangulaire",
+                       "t":  "Construire un patron de pyramide à base rectangulaire",
+                       "theme":  "Aires",
+                       "k":  [
+                                 [
+                                     "patron",
+                                     3
+                                 ],
+                                 [
+                                     "pyramide",
+                                     3
+                                 ],
+                                 [
+                                     "compas",
+                                     1
+                                 ],
+                                 [
+                                     "solide",
+                                     1
+                                 ]
+                             ],
+                       "url":  "https://github.com/BatMillon/videos-maths/releases/download/videos/construire-un-patron-de-pyramide-a-base-rectangulaire.mp4"
                    },
                    {
                        "id":  "conversion-des-aires",
