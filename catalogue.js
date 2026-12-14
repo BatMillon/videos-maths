@@ -1,5 +1,5 @@
 window.CATALOGUE = {
-    "maj":  "09/12/2026",
+    "maj":  "14/12/2026",
     "themes":  [
                    "Droites et segments",
                    "Angles et cercle",
@@ -94,6 +94,74 @@ window.CATALOGUE = {
                                  ]
                              ],
                        "url":  "v/addition-posee.mp4"
+                   },
+                   {
+                       "id":  "additionner-des-fractions-denominateurs-non-multiples",
+                       "t":  "Additionner des fractions - Dénominateurs non multiples",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "fraction",
+                                     3
+                                 ],
+                                 [
+                                     "fractions",
+                                     3
+                                 ],
+                                 [
+                                     "additionner",
+                                     3
+                                 ],
+                                 [
+                                     "addition",
+                                     3
+                                 ],
+                                 [
+                                     "denominateur",
+                                     3
+                                 ],
+                                 [
+                                     "denominateur commun",
+                                     3
+                                 ],
+                                 [
+                                     "commun",
+                                     3
+                                 ],
+                                 [
+                                     "multiple",
+                                     2
+                                 ],
+                                 [
+                                     "multiple commun",
+                                     2
+                                 ],
+                                 [
+                                     "somme",
+                                     2
+                                 ],
+                                 [
+                                     "table",
+                                     1
+                                 ],
+                                 [
+                                     "calculer",
+                                     2
+                                 ],
+                                 [
+                                     "effectuer",
+                                     2
+                                 ],
+                                 [
+                                     "calcul",
+                                     1
+                                 ],
+                                 [
+                                     "operation",
+                                     1
+                                 ]
+                             ],
+                       "url":  "v/additionner-des-fractions-denominateurs-non-multiples.mp4"
                    },
                    {
                        "id":  "additionner-des-fractions",
@@ -2574,24 +2642,6 @@ window.CATALOGUE = {
                                  ]
                              ],
                        "url":  "v/les-trois-medianes-et-le-centre-de-gravite.mp4"
-                   },
-                   {
-                       "id":  "mediatrice-compas-pere-noel-complet-opus-5-5",
-                       "t":  "Mediatrice compas - Pere Noel complet (Opus 5.5)",
-                       "theme":  "Droites remarquables du triangle",
-                       "k":  [
-
-                             ],
-                       "url":  "v/mediatrice-compas-pere-noel-complet-opus-5-5.mp4"
-                   },
-                   {
-                       "id":  "mediatrice-compas-pere-noel-complet-sonnet-5-5",
-                       "t":  "Mediatrice compas - Pere Noel complet (Sonnet 5.5)",
-                       "theme":  "Droites remarquables du triangle",
-                       "k":  [
-
-                             ],
-                       "url":  "v/mediatrice-compas-pere-noel-complet-sonnet-5-5.mp4"
                    },
                    {
                        "id":  "mesurer-un-angle-rapporteur",
