@@ -2252,6 +2252,54 @@ window.CATALOGUE = {
                        "url":  "v/illustrer-la-symetrie-centrale.mp4"
                    },
                    {
+                       "id":  "la-proportionnalite",
+                       "t":  "La proportionnalité",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "proportionnel",
+                                     3
+                                 ],
+                                 [
+                                     "coefficient",
+                                     3
+                                 ],
+                                 [
+                                     "coefficient de proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "tableau",
+                                     2
+                                 ],
+                                 [
+                                     "tableau de proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "prix",
+                                     2
+                                 ],
+                                 [
+                                     "unite",
+                                     1
+                                 ],
+                                 [
+                                     "passage a l unite",
+                                     2
+                                 ],
+                                 [
+                                     "masse",
+                                     1
+                                 ]
+                             ],
+                       "url":  "v/la-proportionnalite.mp4"
+                   },
+                   {
                        "id":  "la-valeur-absolue",
                        "t":  "La valeur absolue",
                        "theme":  "Autres",
