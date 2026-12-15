@@ -2252,6 +2252,98 @@ window.CATALOGUE = {
                        "url":  "v/illustrer-la-symetrie-centrale.mp4"
                    },
                    {
+                       "id":  "la-proportionnalite-exercice-coefficient-de-proportionnalite",
+                       "t":  "La proportionnalité - Exercice - Coefficient de proportionnalité",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "proportionnel",
+                                     2
+                                 ],
+                                 [
+                                     "coefficient",
+                                     3
+                                 ],
+                                 [
+                                     "coefficient de proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "exercice",
+                                     2
+                                 ],
+                                 [
+                                     "tableau",
+                                     2
+                                 ],
+                                 [
+                                     "tableau de proportionnalite",
+                                     2
+                                 ],
+                                 [
+                                     "multiplier",
+                                     1
+                                 ],
+                                 [
+                                     "masse",
+                                     1
+                                 ],
+                                 [
+                                     "recette",
+                                     1
+                                 ]
+                             ],
+                       "url":  "v/la-proportionnalite-exercice-coefficient-de-proportionnalite.mp4"
+                   },
+                   {
+                       "id":  "la-proportionnalite-exercice-passage-par-l-unite",
+                       "t":  "La proportionnalité - Exercice - Passage par l\u0027unité",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "proportionnel",
+                                     2
+                                 ],
+                                 [
+                                     "passage a l unite",
+                                     3
+                                 ],
+                                 [
+                                     "unite",
+                                     3
+                                 ],
+                                 [
+                                     "tableau",
+                                     2
+                                 ],
+                                 [
+                                     "prix",
+                                     2
+                                 ],
+                                 [
+                                     "exercice",
+                                     2
+                                 ],
+                                 [
+                                     "diviser",
+                                     1
+                                 ],
+                                 [
+                                     "multiplier",
+                                     1
+                                 ]
+                             ],
+                       "url":  "v/la-proportionnalite-exercice-passage-par-l-unite.mp4"
+                   },
+                   {
                        "id":  "la-proportionnalite",
                        "t":  "La proportionnalité",
                        "theme":  "Autres",
