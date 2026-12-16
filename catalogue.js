@@ -1,5 +1,5 @@
 window.CATALOGUE = {
-    "maj":  "15/12/2026",
+    "maj":  "16/12/2026",
     "themes":  [
                    "Droites et segments",
                    "Angles et cercle",
@@ -2390,6 +2390,30 @@ window.CATALOGUE = {
                                  ]
                              ],
                        "url":  "v/la-proportionnalite.mp4"
+                   },
+                   {
+                       "id":  "la-regle-de-trois",
+                       "t":  "La règle de trois",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "regle de trois",
+                                     3
+                                 ],
+                                 [
+                                     "proportionnalite",
+                                     3
+                                 ],
+                                 [
+                                     "produit en croix",
+                                     2
+                                 ],
+                                 [
+                                     "tableau",
+                                     2
+                                 ]
+                             ],
+                       "url":  "v/la-regle-de-trois.mp4"
                    },
                    {
                        "id":  "la-valeur-absolue",
