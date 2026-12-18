@@ -1812,6 +1812,50 @@ window.CATALOGUE = {
                        "url":  "v/conversion-des-volumes.mp4"
                    },
                    {
+                       "id":  "critere-de-divisibilite-par-7",
+                       "t":  "Critère de divisibilité par 7",
+                       "theme":  "Autres",
+                       "k":  [
+                                 [
+                                     "divisibilite par 7",
+                                     3
+                                 ],
+                                 [
+                                     "critere de divisibilite par 7",
+                                     3
+                                 ],
+                                 [
+                                     "divisible par 7",
+                                     3
+                                 ],
+                                 [
+                                     "multiple de 7",
+                                     3
+                                 ],
+                                 [
+                                     "7",
+                                     2
+                                 ],
+                                 [
+                                     "divisibilite",
+                                     2
+                                 ],
+                                 [
+                                     "criteres de divisibilite",
+                                     1
+                                 ],
+                                 [
+                                     "diviseur",
+                                     1
+                                 ],
+                                 [
+                                     "table de 7",
+                                     1
+                                 ]
+                             ],
+                       "url":  "v/critere-de-divisibilite-par-7.mp4"
+                   },
+                   {
                        "id":  "criteres-de-divisibilite",
                        "t":  "Critères de divisibilité",
                        "theme":  "Autres",
