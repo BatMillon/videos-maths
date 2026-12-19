@@ -1,5 +1,5 @@
 window.CATALOGUE = {
-    "maj":  "18/12/2026",
+    "maj":  "19/12/2026",
     "themes":  [
                    "Droites et segments",
                    "Angles et cercle",
